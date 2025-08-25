@@ -4,7 +4,7 @@ function App() {
 
   return (
     <main className="container">
-      <HelloWorld/>
+      <HelloWorld mensaje="my friend"/>
     </main>
   )
 }
