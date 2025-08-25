@@ -1,9 +1,14 @@
+import { useState } from "react";
 
 const HelloWorld = ({mensaje}) => {
 
+    const [msj, setMsj] = useState("")
+
     return (
         <div>
-            <h1>Hello {mensaje}!</h1>
+            <h1>Hello {mensaje} {msj}!</h1>
+
+            <button onClick={() => setMsj("(from change state)")}> Click me </button>
         </div>
     );
 };
