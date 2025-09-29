@@ -24,9 +24,9 @@
 
 ## Enlaces Útiles  
 
-![GitHub](https://img.shields.io/badge/GitHub-Repo-6A0DAD?logo=github&logoColor=white&style=for-the-badge)) → [Repositorio en GitHub](https://github.com/masheee/AlgoRitmo))  
+![GitHub](https://img.shields.io/badge/GitHub-Repo-6A0DAD?logo=github&logoColor=white&style=for-the-badge)) → [Repositorio en GitHub](https://github.com/masheee/TP_React_1-2-3))  
 
-![Netlify](https://img.shields.io/badge/Netlify-Sitio-6A0DAD?logo=netlify&logoColor=white&style=for-the-badge)) → [Sitio desplegado](https://algoritmo-c13.netlify.app/))  
+![Netlify](https://img.shields.io/badge/Netlify-Sitio-6A0DAD?logo=netlify&logoColor=white&style=for-the-badge)) → [Sitio desplegado](https://react1-2-3.netlify.app/))  
 
 ---
 
@@ -40,11 +40,11 @@ Para clonar este repositorio y ejecutarlo en tu máquina local, sigue estos paso
 
 # 2. Clona el repositorio
 
-git clone https://github.com/masheee/AlgoRitmo.git  
+git clone https://github.com/masheee/TP_React_1-2-3.git 
 
 # 3. Ingresa al directorio del proyecto
 
-cd AlgoRitmo  
+cd TP_React_1-2-3 
 
 # 4. Abre el archivo index.html en tu navegador
 
